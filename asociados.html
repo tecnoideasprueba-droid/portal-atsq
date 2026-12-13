@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Asociados ATSQ</title><link rel="stylesheet" href="estilo.css"></head><body><main>
+<img class="logo" src="img/logo.png" alt="ATSQ"><p><a href="index.html">← Volver al portal</a></p>
+<p class="aviso" id="demo" hidden><strong>Modo demostración</strong> (usuarios inventados, sin seguridad real).<br>Administrador: admin@example.com / demo-admin<br>Asociado: asociado@example.com / demo-socio</p>
+<form class="caja" id="ingreso"><h1>Ingreso de asociados</h1><input id="correo" type="email" placeholder="Correo" required autocomplete="username"><input id="clave" type="password" placeholder="Contraseña" required autocomplete="current-password"><button>Ingresar</button></form>
+<p id="mensaje" role="status"></p>
+<div id="zona" hidden>
+  <h1 id="saludo"></h1><button id="salir">Cerrar sesión</button>
+  <h2>Avisos y noticias</h2><div id="noticias"></div>
+  <h2>Eventos</h2><div id="eventos"></div>
+  <h2>Documentos</h2><div id="documentos"></div>
+  <div id="admin" hidden>
+    <form class="caja" id="fnoticia"><h2>Publicar noticia</h2><input id="titulo" placeholder="Título" required><textarea id="texto" rows="5" placeholder="Texto" required></textarea><label><input type="checkbox" id="publica"> Mostrar también al público</label><br><button>Publicar</button></form>
+    <form class="caja" id="fevento"><h2>Agregar evento</h2><input id="etitulo" placeholder="Nombre del evento" required><input id="efecha" type="date" required><input id="ehora" placeholder="Hora (por ejemplo 9:00 a.m.)"><input id="elugar" placeholder="Lugar"><textarea id="edesc" rows="3" placeholder="Descripción (opcional)"></textarea><button>Agregar evento</button></form>
+    <form class="caja" id="fdoc"><h2>Subir documento</h2><input id="nombre" placeholder="Nombre del documento" required><input id="archivo" type="file" required><label><input type="checkbox" id="dpublico"> Disponible para el público (aparece en el portal)</label><br><button>Subir</button></form>
+    <div class="caja"><h2>Copia de seguridad</h2><p>Descarga noticias, lista de documentos y usuarios. Los archivos subidos se descargan aparte, con el botón de cada documento.</p><button id="copia">Descargar copia</button></div>
+  </div>
+</div></main>
+<script src="config.js"></script><script src="datos.js"></script><script src="asociados.js"></script></body></html>
